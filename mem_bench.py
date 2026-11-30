@@ -257,8 +257,8 @@ def main():
         d2h_p = copy_bench(d2h=True, size=size, iters=iters, pinned=False)
         print(f"{mb:>7} MiB  {host1:>9.1f}  {hostmp:>9.1f}  {vram:>9.1f}  {h2d:>7.1f}  {d2h:>7.1f}  {h2d_p:>7.1f}  {d2h_p:>7.1f}")
     print("GPU GEMM (PyTorch / cuBLAS via torch.mm):")
-    tflops_bench()
-    fp8_fp4_bench()
+    # tflops_bench()
+    # fp8_fp4_bench()
     seq, ovl = pipeline_bench(1024 * 1024 * 1024)
     print(f"H2D+kernel+D2H pipeline 1GiB: sequential {seq:.1f} / 2-stream overlap {ovl:.1f} GB/s (effective H2D)")
 

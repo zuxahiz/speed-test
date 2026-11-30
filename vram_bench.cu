@@ -1,5 +1,6 @@
 // VRAM internal bandwidth benchmark, exposed to Python via ctypes.
 // Build: nvcc -O3 -arch=sm_120 -shared -o libvram.so vram_bench.cu
+// nvcc -O3 -arch=sm_70 -Xcompiler -fPIC -shared -o libvram.so vram_bench.cu
 #include <cuda_runtime.h>
 #include <ctime>
 
